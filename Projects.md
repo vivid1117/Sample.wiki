@@ -19,6 +19,8 @@
 <img width="1500" alt="projects_create_github" src="https://github.com/user-attachments/assets/d482506d-427c-49af-996d-e6b955ba3912">
 
 プロジェクトで利用できるViewは以下三つで新規に追加する場合、いずれかを選択して作成する
+
+View xx というタブが追加される(xx は連番, タブ名は変更可能)
 - Board
 - Table
 - Roadmap
@@ -26,5 +28,28 @@
 <img width="1500" alt="projects_addview_github" src="https://github.com/user-attachments/assets/e5b6faef-0866-4e02-80d9-6835087f93c9">
 
 ## Table
+
+プロジェクトに紐づいているIssueをテーブル形式で表示
+
+ヘッダーについてはカスタマイズ可能(項目の表示・非表示切替, 独自の項目も追加可能)
+<img width="1500" alt="projects_table_github" src="https://github.com/user-attachments/assets/286cc41b-0dab-4086-8315-9546823f4298">
+
+- ヘッダー
+  - Select column - 対象列のカラムを選択
+  - Sort ascending - 対象列をソート（昇順）
+  - Sort descending - 対象列をソート（降順）
+  - Filter by values - 対象列のフィルタリング（完全一致）
+  - Filter by type or state - 対象列のフィルタリング（種類やステータス）
+<img width="1500" alt="projects_table_header_github" src="https://github.com/user-attachments/assets/ab808d38-1703-4013-8af3-96f891233821">
+
+- オプション
+  - Configuration
+    - Fields
+    - Fields
+    - Fields
+
+
+
+
 ## Board
 ## Roadmap
