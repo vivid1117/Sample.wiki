@@ -48,6 +48,10 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 
     独自の項目を追加することが可能（+ New field）
     <img width="1500" alt="projects_table_window_fields_github" src="https://github.com/user-attachments/assets/53767887-da9d-4fca-aaec-3172ffc60c8f">
+    フィールド名を指定し、タイプを指定
+
+    例えば進捗率など追加：Issue側でも追加した項目が表示される
+    <img width="1500" alt="projects_table_window_fields_add_new_field_github" src="https://github.com/user-attachments/assets/8917e163-04f7-497a-b8a4-86a693f747ba">
 
 
     - Group by - 表示方法デフォルト設定（グルーピング表示設定） 
