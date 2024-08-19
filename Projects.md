@@ -33,17 +33,15 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 <img width="1500" alt="projects_table_github" src="https://github.com/user-attachments/assets/286cc41b-0dab-4086-8315-9546823f4298">
 
 - ヘッダー操作
-    - Select column - 対象列のカラムを選択
-    - Sort ascending - 対象列をソート（昇順）
-    - Sort descending - 対象列をソート（降順）
-    - Filter by values - 対象列のフィルタリング（完全一致）
-    - Filter by type or state - 対象列のフィルタリング（種類やステータス）
-<img width="1500" alt="projects_table_header_github" src="https://github.com/user-attachments/assets/ab808d38-1703-4013-8af3-96f891233821">
-
+  <img width="1500" alt="projects_table_header_github" src="https://github.com/user-attachments/assets/ab808d38-1703-4013-8af3-96f891233821">
+  - Select column - 対象列のカラムを選択
+  - Sort ascending - 対象列をソート（昇順）
+  - Sort descending - 対象列をソート（降順）
+  - Filter by values - 対象列のフィルタリング（完全一致）
+  - Filter by type or state - 対象列のフィルタリング（種類やステータス）
 
 - オプション
-<img width="1500" alt="projects_table_window_github" src="https://github.com/user-attachments/assets/e9ed51e3-f4e8-43bc-bb10-17a4140506ee">
-
+  <img width="1500" alt="projects_table_window_github" src="https://github.com/user-attachments/assets/e9ed51e3-f4e8-43bc-bb10-17a4140506ee">
   - Configuration
     - Fields - ヘッダー項目のデフォルト設定（表示・非表示設定）
 
@@ -70,5 +68,66 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 
 ## Board
 
+プロジェクトに紐づいているIssueをボードで表示
+
+<img width="1500" alt="projects_board_github" src="https://github.com/user-attachments/assets/bbe02855-edfd-459b-a832-ed9102d7b9bb">
+
+- オプション
+  <img width="1500" alt="projects_board_window_github" src="https://github.com/user-attachments/assets/c3ea8d22-1238-44d0-aed4-84c6c04a8408">
+
+  - Configuration
+    - Fields - Tableで表示されているものと同じ
+    - Column by - 表示方法デフォルト設定（グルーピング表示設定）
+    - Group by - Tableで表示されているものと同じ
+    - Sort by - Tableで表示されているものと同じ Board上で変更してもBoard上では特に変化はない
+    - Field sum - 追加したフィールドNumber型のものがあれば合算値が表示される
+
+    追加したフィールドにNumber型で定義されたものがある場合は選択が可能
+    
+    選択するとそれぞれのカラムの上にIssueに設定されている該当項目の合算値がカラムの上部に表示される
+    <img width="1500" alt="projects_board_option_fieldsum_github" src="https://github.com/user-attachments/assets/694d72a0-797c-4371-9f66-40757825cba5">
+
+
+    - Slice by - Tableで表示されているものと同じ
+  - Generate chart - プロジェクトの情報をチャート化
+  - Rename view - ビュー名変更
+  - Duplicate view - ビューの複製
+  - Delete view - ビューの削除
+  - Export view data - ビューのエクスポート（tsv形式でDLされる） → GitHub内でインポートする機能はない
+
+- カラム追加
+
+一枠をカラムという単位になる
+
+カラムはボードの一番右側のカラムの横に表示される
+
+<img width="1500" alt="projects_board_column_custom_github" src="https://github.com/user-attachments/assets/b733fc62-e85b-45ad-b8ba-7f10ddcec5ff">
+<img width="1500" alt="projects_board_column_add_github" src="https://github.com/user-attachments/assets/b2b84065-72d6-4987-9ef5-a36934aae423">
+
+新規に追加したカラムは一番右側に表示
+
+カラムはドラッグで入れ替えが可能
 
 ## Roadmap
+
+プロジェクトに紐づいているIssueをロードマップで表示
+
+<img width="1500" alt="projects_roadmap_github" src="https://github.com/user-attachments/assets/56fd4085-3dff-4405-8383-754c8a37748c">
+
+- オプション
+  <img width="1500" alt="projects_roadmap_window_github" src="https://github.com/user-attachments/assets/f63f2bb9-ff0b-464d-aaab-0c33dadf06a4">
+
+  - Configuration
+    - Group by - Tableで表示されているものと同じ
+    - Markers - 
+    - Sort by - Tableで表示されているものと同じ
+    - Dates - 
+    - Zoom level - 
+    - Slice by - Tableで表示されているものと同じ
+  - Truncate titles - 
+  - Show date fields -
+  - Generate chart - プロジェクトの情報をチャート化
+  - Rename view - ビュー名変更
+  - Duplicate view - ビューの複製
+  - Delete view - ビューの削除
+  - Export view data - ビューのエクスポート（tsv形式でDLされる） → GitHub内でインポートする機能はない
