@@ -79,7 +79,7 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
     - Fields - Tableで表示されているものと同じ
     - Column by - 表示方法デフォルト設定（グルーピング表示設定）
     - Group by - Tableで表示されているものと同じ
-    - Sort by - Tableで表示されているものと同じ Board上で変更してもBoard上では特に変化はない
+    - Sort by - Tableで表示されているものと同じ
     - Field sum - 追加したフィールドNumber型のものがあれば合算値が表示される
 
     追加したフィールドにNumber型で定義されたものがある場合は選択が可能
