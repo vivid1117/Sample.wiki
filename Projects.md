@@ -19,11 +19,11 @@
 <img width="1500" alt="projects_create_github" src="https://github.com/user-attachments/assets/d482506d-427c-49af-996d-e6b955ba3912">
 
 プロジェクトで利用できるViewは以下三つで新規に追加する場合、いずれかを選択して作成する
-
-View xx というタブが追加される(xx は連番, タブ名は変更可能)
 - Board
 - Table
 - Roadmap
+
+View xx というタブが追加される(xx は連番, タブ名は変更可能)
 
 <img width="1500" alt="projects_addview_github" src="https://github.com/user-attachments/assets/e5b6faef-0866-4e02-80d9-6835087f93c9">
 
@@ -45,18 +45,18 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 - オプション
   - Configuration
     - Fields - ヘッダー項目のデフォルト設定（表示非表示設定）
+
+    独自の項目を追加することが可能
+
     - Group by - 表示方法デフォルト設定（グルーピング表示設定） 
     - Sort by - ソートのデフォルト設定
     - Slice by - 切り出し項目のデフォルト設定（設定したデータのみを表示, 表示項目はオンオフや別項目への切替も可）
   - Generate chart - プロジェクトの情報をチャート化
   - Rename view - ビュー名変更
-  - Duplicate view
-  - Delete view
-  - Export view data
-
-
-
-
+  - Duplicate view - ビューの複製
+  - Delete view - ビューの削除
+  - Export view data - ビューのエクスポート（tsv形式でDLされる） → GitHub内でインポートする機能はない
+<img width="1500" alt="projects_table_window_github" src="https://github.com/user-attachments/assets/e9ed51e3-f4e8-43bc-bb10-17a4140506ee">
 
 ## Board
 ## Roadmap
