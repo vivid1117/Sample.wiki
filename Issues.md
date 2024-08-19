@@ -12,7 +12,7 @@
 - Projects - プロジェクトを設定
   
   以下項目は新規作成時には指定できない(編集時のみ設定可能)
-  - Status - ステータス Boardで定義項目に紐づく
+  - Status - ステータス Boardで定義した項目に紐づく
   - Priority - 優先度 P0：最優先, P1：高優先度, P2：中優先度
   - Size - Issueの重みづけ XS, S, M, L XL
   - Estimate - 工数 時間もしくは日数等を入力(単位や利用方法についてはプロジェクト等で統一させるように)
@@ -20,4 +20,8 @@
   - Start date - 開始日
   - End date - 終了日
 - Milestone - マイルストーンを設定
+
 <img width="1500" alt="issue_create_github" src="https://github.com/user-attachments/assets/01d4ce82-6e51-4a77-b670-b9251c106348">
+
+Projects - 編集時に設定できる項目（画面右側）
+<img width="1500" alt="issue_update_projects_github" src="https://github.com/user-attachments/assets/06b405c2-792a-4040-9210-8e2d550556a1">
