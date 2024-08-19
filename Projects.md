@@ -44,9 +44,16 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 
 - オプション
   - Configuration
-    - Fields
-    - Fields
-    - Fields
+    - Fields - ヘッダー項目のデフォルト設定（表示非表示設定）
+    - Group by - 表示方法デフォルト設定（グルーピング表示設定） 
+    - Sort by - ソートのデフォルト設定
+    - Slice by - 切り出し項目のデフォルト設定（設定したデータのみを表示, 表示項目はオンオフや別項目への切替も可）
+  - Generate chart - プロジェクトの情報をチャート化
+  - Rename view - ビュー名変更
+  - Duplicate view
+  - Delete view
+  - Export view data
+
 
 
 
