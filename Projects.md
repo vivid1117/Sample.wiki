@@ -46,7 +46,9 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
   - Configuration
     - Fields - ヘッダー項目のデフォルト設定（表示非表示設定）
 
-    独自の項目を追加することが可能
+    独自の項目を追加することが可能（+ New field）
+    <img width="1500" alt="projects_table_window_fields_github" src="https://github.com/user-attachments/assets/53767887-da9d-4fca-aaec-3172ffc60c8f">
+
 
     - Group by - 表示方法デフォルト設定（グルーピング表示設定） 
     - Sort by - ソートのデフォルト設定
