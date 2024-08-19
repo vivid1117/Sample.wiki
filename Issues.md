@@ -11,7 +11,11 @@
 - Labels - ラベルを設定
 - Projects - プロジェクトを設定
   
-  以下項目は新規作成時には指定できない(編集時のみ設定可能)
+  以下項目は新規作成時には指定できない - プロジェクトのTableで定義した項目が表示される
+
+  プロジェクトで項目をカスタマイズできる
+
+  例えば以下のような項目を作成して管理することも可能
   - Status - ステータス Boardで定義した項目に紐づく
   - Priority - 優先度 P0：最優先, P1：高優先度, P2：中優先度
   - Size - Issueの重みづけ XS, S, M, L XL
@@ -19,6 +23,7 @@
   - Iteration - 期間の設定 アジャイルのようなスプリントで管理をする場合に利用
   - Start date - 開始日
   - End date - 終了日
+  - Progress rate - 進捗率
 - Milestone - マイルストーンを設定
 
 <img width="1500" alt="issue_create_github" src="https://github.com/user-attachments/assets/01d4ce82-6e51-4a77-b670-b9251c106348">
