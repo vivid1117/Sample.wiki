@@ -119,13 +119,13 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
 
   - Configuration
     - Group by - Tableで表示されているものと同じ
-    - Markers - 
+    - Markers - ロードマップ上に表示するマーカーの設定
     - Sort by - Tableで表示されているものと同じ
-    - Dates - 
-    - Zoom level - 
+    - Dates - Start date: ロードマップ上の開始位置の設定, Target date: ロードマップ上の終了位置の設定
+    - Zoom level - ロードマップの表示範囲
     - Slice by - Tableで表示されているものと同じ
-  - Truncate titles - 
-  - Show date fields -
+  - Truncate titles - ロードマップ上に表示されているIssue名を枠内に収めるかはみ出しても全文表示するかの設定
+  - Show date fields - ロードマップ上に日付の項目の表示・非表示の設定（Issueタイトルの右側に表示される）
   - Generate chart - プロジェクトの情報をチャート化
   - Rename view - ビュー名変更
   - Duplicate view - ビューの複製
