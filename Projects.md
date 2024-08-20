@@ -120,8 +120,12 @@ View xx というタブが追加される(xx は連番, タブ名は変更可能
   - Configuration
     - Group by - Tableで表示されているものと同じ
     - Markers - ロードマップ上に表示するマーカーの設定
+
+    マイルストーンかカスタムフィールド（Date型）を設定できる
+    ![project_roadmap_markers_GitHub](https://github.com/user-attachments/assets/a634b1c2-6d4a-4b29-b698-aceebf077385)
     - Sort by - Tableで表示されているものと同じ
     - Dates - Start date: ロードマップ上の開始位置の設定, Target date: ロードマップ上の終了位置の設定
+    ![project_roadmap_date_GitHub](https://github.com/user-attachments/assets/b5722965-6cc6-4f9d-a327-9e210d7a4449)
     - Zoom level - ロードマップの表示範囲
     - Slice by - Tableで表示されているものと同じ
   - Truncate titles - ロードマップ上に表示されているIssue名を枠内に収めるかはみ出しても全文表示するかの設定
