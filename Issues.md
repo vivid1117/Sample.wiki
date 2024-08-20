@@ -32,3 +32,32 @@ Projects - 編集時に設定できる項目（画面右側）
 <img width="1500" alt="issue_update_projects_github" src="https://github.com/user-attachments/assets/06b405c2-792a-4040-9210-8e2d550556a1">
 
 # 機能連携
+- プロジェクト
+
+  Issue作成時にプロジェクトに紐づけると自動で以下の機能と連携される
+  - テーブル
+  - ボード
+  - ロードマップ
+- クローズ
+  - PullRequest
+    コメントに「close」, 「fix」, 「resolve」を含めてIssue番号を指定するとマージされたタイミングでIssueも自動でクローズされる
+
+    例）close #123
+
+# テンプレート
+
+Issueはテンプレートを作成できる
+
+テンプレートはリポジトリに紐づく
+
+- 作成方法
+![Issue_templates_create_frow1_github](https://github.com/user-attachments/assets/b9141048-9e6d-4f91-bc83-bbf8150475c9)
+
+![Issue_templates_create_frow2_github](https://github.com/user-attachments/assets/2e487689-c3e0-4ab0-89fd-61a923a3ae29)
+
+![Issue_templates_create_github](https://github.com/user-attachments/assets/9e3c47ac-c1ed-482d-8796-aac5398c0ee2)
+
+- 利用方法
+
+Issue作成時にテンプレートがある場合、テンプレートの選択画面が表示される
+![Issue_use_template_GitHub](https://github.com/user-attachments/assets/dc1b8fff-4009-42fa-a1e0-dab48681a622)
