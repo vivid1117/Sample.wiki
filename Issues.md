@@ -30,3 +30,5 @@
 
 Projects - 編集時に設定できる項目（画面右側）
 <img width="1500" alt="issue_update_projects_github" src="https://github.com/user-attachments/assets/06b405c2-792a-4040-9210-8e2d550556a1">
+
+# 機能連携
