@@ -13,8 +13,8 @@ CI/CDパイプラインの作成・管理運用を行う
 <img width="1500" alt="action_workflow_create_github" src="https://github.com/user-attachments/assets/d6352b96-4346-4337-b569-49d49958dca7">
 
 1. ルートリポジトリに「.github/workflows」フォルダを作成
-1.「blank.yml」が作成される
-1.「Commit changes」で直接コミット可
+1. 「blank.yml」が作成される - ファイル名変更可
+1. 「Commit changes」で直接コミット可
 
 <img width="1500" alt="action_workflow_create_simple_github" src="https://github.com/user-attachments/assets/9d6d3b82-1c45-4806-901f-f1b0afc63f15">
 
