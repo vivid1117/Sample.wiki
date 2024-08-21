@@ -3,6 +3,13 @@
 CI/CDパイプラインの作成・管理運用を行う
 
 # 利用方法
+## ワークフロー作成
+
+テンプレートから選択
+
+<img width="1500" alt="action_workflow_create_github" src="https://github.com/user-attachments/assets/d6352b96-4346-4337-b569-49d49958dca7">
+
+
 ## 実行ログ
 
 実行されたジョブが表示される
