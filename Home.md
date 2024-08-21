@@ -11,13 +11,18 @@ Wikiを利用する場合、オプション機能であるためデフォルト�
 <img width="1500" alt="wiki_setting_github" src="https://github.com/user-attachments/assets/b87a877f-2651-4766-9653-3cd5cc6e7da2">
 
 - Wiki概要
+  - [Actions](Actions)
 
-[Actions](Actions)
+    CI/CDパイプラインの構築・運用について
+  - [Issues](Issues)
 
-[Issues](Issues)
+    課題の管理・運用について
+  - [Labels](Labels)
 
-[Labels](Labels)
+    課題やマイルストーン, プロジェクトに紐づけるラベルの管理・運用について
+  - [Milestones](Milestones)
 
-[Milestones](Milestones)
+    マイルストーンの管理・運用について
+  - [Projects](Projects)
 
-[Projects](Projects)
+    プロジェクトの管理・運用について
